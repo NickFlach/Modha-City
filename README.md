@@ -212,3 +212,7 @@ Engineering-City/
 - [GitHub Issues](https://github.com/The-ESCO-Group/Engineering-City/issues)
 
 The product launcher prints its support-log location when it starts. Backend health is available at `http://127.0.0.1:8000/api/health`.
+
+## License
+
+[Space Child License v1.0](https://legal.spacechild.love/license): source-available and peace-conditional. Free for peaceful, humanitarian, commercial and defensive use; withheld for the uses in its Peace Clause. See `LICENSE` and `NOTICE`.
